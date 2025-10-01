@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Skapar en class som döps till container för allt innehåll-->
+
+  <div class="container">
+    <!--Skapar en header som innehåller en nav + unorderd list som ska bli min meny-->
+    <header>
+      <div class="topbar"> <!--Gör en class som heter topbar för att kunna göra en rad med logga och meny i CSS-->
+
+        <!--Lägger in loggan och gör så att den blir klickbar och tar en tillbaka till startsidan som är index.html-->
+        <a href="index.html">
+          <!--La loggan i en mapp som heter images i samma mapp som alla andra dokument så därför är länken såhär-->
+          <img src="images/logga.jpg" alt="min logga" class="logo">
+        </a>
+
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html">Startsida</a></li>
+
+            <li>
+              <a href="kurser.html">Kurser</a>
+            </li>
+
+            <li><a href="bilder.html" class="active">Bilder</a></li>
+
+            <li>
+              <a href="kontakt.html">Kontakt</a>
+            </li>
+            <li>
+              <a href="about.html">Om</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <h1>Välkommen till Susanna Carlssons portfolio</h1>
+
+    </header>
+
+    <!--Skapar main där allt innehåll ska ligga-->
+    <main class="two-columns">
+      <!-- Vänster spalt: undernavigering -->
+      <section class="sidebar">
+        <nav class="subnav">
+          <ul>
+            <li><a href="bilder.html">Bilder</a></li>
+            <li><a href="bilder2.html">Bilder 2</a></li>
+            <li><a href="bilder3.html" class="active">Bilder 3</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <!-- Höger spalt: innehåll -->
+
+      <section class="content">
+        <h2>Bilder på Nico 2 år</h2>
+
+        <div class="gallery">
+          <img src="images/nicotwo.jpg" alt="Nico badar badkar">
+          <img src="images/nicotwo1.jpg" alt="Nico firar midsommar">
+          <img src="images/nicotwo2.jpg" alt="Nico äter glass">
+        </div>
+      </section>
+    </main>
+    <!--Skapar en footer-->
+    <footer>
+      <div class="footertext">
+        &copy; Webbutveckling 1 – DT057G •
+        <time datetime="2025-09-15">2025-09-15</time> •
+        Susanna Carlsson •
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

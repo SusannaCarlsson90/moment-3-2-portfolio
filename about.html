@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Skapar en class som döps till container för allt innehåll-->
+
+  <div class="container">
+    <!--Skapar en header som innehåller en nav + unorderd list som ska bli min meny-->
+    <header>
+      <div class="topbar"> <!--Gör en class som heter topbar för att kunna göra en rad med logga och meny i CSS-->
+
+        <!--Lägger in loggan och gör så att den blir klickbar och tar en tillbaka till startsidan som är index.html-->
+        <a href="index.html">
+          <!--La loggan i en mapp som heter images i samma mapp som alla andra dokument så därför är länkane såhär-->
+          <img src="images/logga.jpg" alt="min logga" class="logo">
+        </a>
+
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html">Startsida</a></li>
+
+            <li>
+              <a href="kurser.html">Kurser</a>
+            </li>
+            <li>
+              <a href="bilder.html">Bilder</a>
+            </li>
+            <li>
+              <a href="kontakt.html">Kontakt</a>
+            </li>
+
+            <li><a href="about.html" class="active">Om</a></li>
+
+
+          </ul>
+        </nav>
+      </div>
+      <h1>Välkommen till Susanna Carlssons portfolio</h1>
+
+    </header>
+
+    <!--Skapar main där allt innehåll ska ligga-->
+    <main>
+      <article class="about-me">
+
+        <img src="images/liseberg.jpeg" alt="Marcus, Sanna, Nico på Liseberg">
+        Jag heter Susanna, är 35 år gammal och bosatt i Göteborg. Ursprungligen är jag från Stockholm men därifrån
+        flyttade jag
+        när jag var 19 år gammal. Har därefter bott i Lillsved (Stockholms skärgård), Örebro, Kenya och Falun.
+        Precis innan Kenya träffade jag min man, detta är nu åtta år sedan. Vi bor tillsammans med vår son Nico.
+        Innan jag började plugga Webbutveckling så arbetade jag 15 år i
+        träningsbranschen. Har i branschen arbetat som personlig tränare, lokalt ansvarig för personliga tränare,
+        regionalt ansvarig för personliga tränare i Dalarnas län, Gävleborgs län och Luleå. Har även instruerat mycket
+        gruppträning och liknande. Senaste åren har jag arbetat som platschef på Nordic Wellness. Mycket goda meriter
+        från att jobba med försäljning och att arbeta i team/skapa team.
+
+        På fritiden älskar jag ironiskt nog kopplat till min bakgrund i träningsbranschen att baka, har även lärt mig
+        virka i år. Sedan är ju min favoritsyssla att umgås med min son, men självklart min man, vänner, träna och ligga
+        på soffan och streama serier med en burk kakor och en kopp varm choklad.
+
+      </article>
+    </main>
+    <!--Skapar en footer-->
+    <footer>
+      <div class="footertext">
+        &copy; Webbutveckling 1 – DT057G •
+        <time datetime="2025-09-15">2025-09-15</time> •
+        Susanna Carlsson •
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

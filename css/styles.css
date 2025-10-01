@@ -1,0 +1,442 @@
+/*Skapar en styling som gäller för allt innehåll*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  /*ingen padding eller marginal*/
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Helvetica neue", Arial, sans-serif;
+  line-height: 1.2;
+}
+
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  /*ingen marginal uppåt men lika åt hö/vä vilket gör att containern centreras*/
+  border: 1px solid black;
+}
+
+/*stylar med flex och hoppas vi fick det för att menyn skulle hamna som jag ville med loggan*/
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /*logga till vänster, meny till höger */
+  padding: 10px;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+  /*gör den kvadratisk*/
+  border-radius: 50%;
+  /*gör loggan/hörnen rund*/
+  object-fit: cover;
+  /*beskär bilden om den inte är kvadratisk*/
+}
+
+
+header {
+  background-image: url('../images/flowers.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 40vh;
+  font-size: larger;
+
+  /*100vh är hela höjden för webbsidan */
+}
+
+header h1 {
+  text-align: center;
+  color: white;
+  line-height: 1.2;
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  font-size: 2rem;
+  padding: 60px;
+  font-size: 50px;
+
+}
+
+
+/* kapsla in floatarna */
+main {
+  overflow: hidden;
+}
+
+/*ordnar så bilderna inte är suddiga på förstasidan */
+.middle .post img {
+  display: block;
+  /* tar bort inline-glapp */
+  width: 200px;
+  /* exakt bredd */
+  height: 120px;
+  /* exakt höjd */
+  object-fit: cover;
+  /* fyll rutan utan att stretcha, beskär snyggt */
+  margin: 0 auto;
+  /*centrerar bilden*/
+  border-radius: 25%;
+  /*rundar kanterna på bilderna*/
+}
+
+.left {
+  position: relative;
+  float: left;
+  width: 25%;
+  background-color: beige;
+  min-height: 40vh;
+  padding: 20px;
+  padding-bottom: 9999px;
+  margin-bottom: -9999px;
+}
+
+/*sista två (9999px)är för at jag ville få mina färger på section left och right att sträcka sig hela vägen ner på sidan, slutade efter mindre än halva innan*/
+
+.left p {
+  text-align: center;
+  padding: 20px;
+  font-family: cursive;
+}
+
+.middle {
+  position: relative;
+  float: left;
+  width: 50%;
+  background: white;
+  min-height: 40vh;
+  text-align: center;
+  /*centrerar innehåll*/
+  padding: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.right {
+  position: relative;
+  float: left;
+  /* viktigt: LEFT, inte right, ska ligga vänster om middle*/
+  width: 25%;
+  background-color: beige;
+  min-height: 40vh;
+  padding: 20px;
+
+  padding-bottom: 9999px;
+  margin-bottom: -9999px;
+}
+
+.right p {
+  text-align: center;
+  padding: 20px;
+  font-family: cursive;
+}
+
+.left h2,
+.middle h2,
+.right h2 {
+  text-align: center;
+
+}
+
+main {
+  overflow: hidden;
+  /*Viktig när man har element som har floats*/
+}
+
+footer {
+  position: relative;
+  /*Inre blocket kommer förhålla sig till det block som ligger utanför så i detta fall anpassar sig inte footer text till skärmläsaren*/
+  height: 100px;
+  background-color: whitesmoke;
+  width: 100%;
+  /*ska ta hela bredden*/
+
+}
+
+.footertext {
+  position: absolute;
+  line-height: 100px;
+  /*för att få i mitten samma höjd som blocket den ligger i*/
+  left: 10px;
+  /*Skjuter in lite från kanten*/
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /* viktigt för att kapsla in floatade li */
+  background-color: #333;
+}
+
+nav li {
+  float: left;
+}
+
+nav a {
+  display: block;
+  /* gör hela ytan klickbar */
+  color: white;
+  /* vit text */
+  text-align: center;
+  padding: 14px 20px;
+  /* jämnt avstånd */
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+/*hover = vad händer när muspekaren drar över*/
+nav a:hover {
+  background-color: #575757;
+  /* mörkare vid hover */
+  color: white;
+}
+
+/*markerar aktiv sida*/
+nav a.active {
+  background-color: #04AA6D;
+  /* grön highlight */
+  font-weight: bold;
+}
+
+
+/* Se till att "aktuell sida" vinner även om den är besökt */
+nav a.active,
+nav a.active:visited {
+  background-color: #04AA6D;
+  font-weight: bold;
+  color: white;
+}
+
+/* Besökta länkar i innehållet */
+a:visited {
+  color: hsl(270 70% 45% / 0.65);
+}
+
+
+
+.about-me img {
+  display: block;
+  /* gör bilden till block */
+  margin: 0 auto 20px auto;
+  /* centrerar och ger luft under */
+  max-width: 300px;
+  /* aldrig bredare än 300px */
+  height: auto;
+  /* behåll proportionerna */
+  border-radius: 8px;
+  /*rundade hörn */
+}
+
+
+.about-me {
+  max-width: 600px;
+  /* gör varje artikel lagom smal */
+  margin: 20px auto;
+  /* lite luft + centrerad */
+  padding: 15px;
+
+  /* ljus bakgrund */
+  border-radius: 8px;
+  /* rundade hörn */
+  line-height: 1.6;
+  /* gör texten mer lättläst */
+}
+
+fieldset {
+  max-width: 400px;
+  /* bestämmer maxbredden */
+  margin: 20px 0;
+  /* centrerar den på sidan */
+  padding: 15px;
+  /* lite luft inuti ramen */
+}
+
+/*stylar länkarna i kontakt*/
+a {
+  color: #0a66c2;
+
+  text-decoration: underline;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+
+/* Wrapper som kapslar in floatarna på bildsidorna*/
+.two-columns {
+  overflow: hidden;
+}
+
+/* Vänsterspalt */
+.sidebar {
+  float: left;
+  width: 25%;
+  /*25% vänster */
+  padding: 12px;
+  background: #f8edc0;
+  border: 3px solid #222;
+  box-sizing: border-box;
+}
+
+/* Högerspalt */
+.content {
+  float: left;
+  width: 75%;
+  /* resterande till höger */
+  padding: 20px;
+  background: #d8e9fb;
+  border: 3px solid #222;
+  box-sizing: border-box;
+}
+
+
+
+/* Subnav vertikal lista */
+.subnav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.subnav li {
+  margin-bottom: 8px;
+}
+
+.subnav a {
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  background: #333;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.subnav a:hover {
+  background: #555;
+}
+
+.subnav a:visited {
+  color: #c7b3ff;
+}
+
+
+
+/* Galleri: tre bilder på rad */
+.gallery img {
+  float: left;
+  /* rad med float */
+  width: 30%;
+  /* ungefär tre per rad */
+  margin-right: 3.333%;
+  /* mellanrum */
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 8px;
+  border: 2px solid #333;
+  box-sizing: border-box;
+}
+
+.table-wrap {
+  width: 600px;
+}
+
+/*lägger på padding så det blir mer lättläst*/
+th,
+td {
+  padding: 7px 10px 10px 10px;
+}
+
+th {
+  text-transform: uppercase;
+  /*gör rubrikerna ill stora bokstäver*/
+  letter-spacing: 0.1em;
+  /*styr avståndet mellan tecken*/
+  font-size: 90%;
+  border-bottom: 2px solid #111111;
+  /*linjer högst upp i tabellen*/
+  border-top: 1px solid #999;
+  /*linjer högst upp i tabellen*/
+  text-align: left;
+  /*justerar texten så den ligger åt vänster*/
+}
+
+.even {
+  background-color: #efefef;
+}
+
+/*fixar tabell foten så text centreras osv*/
+table tfoot td {
+  text-align: center;
+  font-weight: bold;
+  padding: 12px 14px;
+  border-bottom: 2px solid #111111;
+  /*linje längst ner*/
+  border-top: 1px solid #999;
+  /*linje ovanför footern*/
+}
+
+/*lägger till hover färg*/
+tr:hover {
+  background-color: lightblue;
+}
+
+#main-nav a:link {
+  color: white;
+}
+
+#main-nav a:visited {
+  color: #c7b3ff;
+}
+
+#main-nav a:hover {
+  background: #575757;
+  color: white;
+}
+
+#main-nav a:active {
+  color: yellow;
+}
+
+#main-nav a.active,
+#main-nav a.active:visited {
+  background: #04AA6D;
+  color: white;
+  font-weight: bold;
+}
+
+/* Fixera hela raden med logga + meny */
+header .topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /*lägg topbaren över resten, högre tal ovanpå lägre tal*/
+  background: #333;
+  /* samma som menyn */
+  padding: 0 10px;
+  /* sidluft */
+}
+
+/* Meny-bakgrunden behövs inte när topbar har den */
+header .topbar nav ul {
+  background: transparent;
+}
+
+/* Ger plats så innehållet inte hamnar under den fasta raden */
+header {
+  padding-top: 64px;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Skapar en class som döps till container för allt innehåll-->
+
+  <div class="container">
+    <!--Skapar en header som innehåller en nav + unorderd list som ska bli min meny-->
+    <header>
+      <div class="topbar"> <!--Gör en class som heter topbar för att kunna göra en rad med logga och meny i CSS-->
+
+        <!--Lägger in loggan och gör så att den blir klickbar och tar en tillbaka till startsidan som är index.html-->
+        <a href="index.html">
+          <!--La loggan i en mapp som heter images i samma mapp som alla andra dokument så därför är länkane såhär-->
+          <img src="images/logga.jpg" alt="min logga" class="logo">
+        </a>
+
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html">Startsida</a></li>
+
+            <li>
+              <a href="kurser.html">Kurser</a>
+            </li>
+            <li>
+              <a href="bilder.html">Bilder</a>
+            </li>
+
+            <li><a href="kontakt.html" class="active">Kontakt</a></li>
+            <li>
+              <a href="about.html">Om</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <h1>Välkommen till Susanna Carlssons portfolio</h1>
+
+    </header>
+
+    <!--Skapar main där allt innehåll ska ligga-->
+    <main>
+      <h2>Kontakt</h2>
+
+      <h3>LinkedIn:</h3>
+      <p>
+        <a href="https://www.linkedin.com/in/susanna-carlsson/" target="_blank" rel="noopener">
+          <!--Target blank öppnar i ny flik, rel noopener är en prestanda/säkerhetsförbättring vid öppnande av ny flik-->
+          Min LinkedIn-profil
+        </a>
+      </p>
+
+      <h3>GitHub:</h3>
+      <p>
+        <a href="https://github.com/SusannaCarlsson90" target="_blank" rel="noopener">
+          Mitt GitHub-konto
+        </a>
+      </p>
+
+      <h3>E-post:</h3>
+      <p>
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </p>
+      <form> <!--Skapar ett formulär-->
+        <fieldset>
+          <legend>Kontaktformulär</legend>
+
+          <p>
+            <label for="namn">Namn:</label>
+            <input type="text" id="namn" name="namn" placeholder="Förnamn och efternamn" size="35">
+          </p>
+
+          <p>
+            <label for="epost">E-post:</label>
+            <input type="email" id="epost" name="epost" placeholder="namn@domän.se" size="35">
+          </p>
+
+          <p>Yrke:</p>
+          <select name="yrkesroller">
+            <option value="webbutvecklare">Webbutvecklare</option>
+            <option value="webbdesigner">Webbdesigner</option>
+            <option value="projektledare">Projektledare</option>
+            <option value="nätverksspecialist">Nätverksspecialist</option>
+            <option value="administratör">Administratör</option>
+          </select>
+          <p>
+            <label>
+              Nyhetsbrev:
+              <input type="checkbox" name="nyhetsbrev" value="ja">
+
+            </label>
+          </p>
+          <p>Anställd:</p>
+          <p>
+            <!--Label gör både knappen och texten klickbar. "input type radio= en liten cirkel att bocka i". Name=anställd gör att bara En av knapparna med samma namn kan väljas-->
+            <label> <input type="radio" name="anställd" value="Ja"> Ja</label>
+            <label> <input type="radio" name="anställd" value="Nej"> Nej </label>
+          </p>
+          <p>
+            <!-- Label = texten framför fältet. "for" pekar på vilken ruta den hör ihop med -->
+            <label for="meddelande">Meddelande:</label> <br>
+            <!-- textarea = en stor ruta där man kan skriva flera rader text
+         id och name = används för att känna igen fältet
+         rows = hur många rader högt rutan ska vara
+         cols = ungefär hur många tecken brett -->
+            <textarea id="meddelande" name="meddelande" rows="6" cols="40"></textarea>
+          </p>
+
+          <!-- Knapp för att skicka formuläret (behöver inte fungera i uppgiften) -->
+          <p><button type="submit">Skicka</button>
+
+            <!-- Knapp för att nollställa = rensar alla fält i formuläret automatiskt -->
+            <button type="reset">Nollställ</button>
+          </p>
+        </fieldset>
+      </form>
+    </main>
+    <!--Skapar en footer-->
+    <footer>
+      <div class="footertext">
+        &copy; Webbutveckling 1 – DT057G •
+        <time datetime="2025-09-15">2025-09-15</time> •
+        Susanna Carlsson •
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

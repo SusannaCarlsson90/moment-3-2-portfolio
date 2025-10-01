@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Skapar en class som döps till container för allt innehåll-->
+
+  <div class="container">
+    <!--Skapar en header som innehåller en nav + unorderd list som ska bli min meny-->
+    <header>
+      <div class="topbar"> <!--Gör en class som heter topbar för att kunna göra en rad med logga och meny i CSS-->
+
+        <!--Lägger in loggan och gör så att den blir klickbar och tar en tillbaka till startsidan som är index.html-->
+        <a href="index.html">
+          <!--La loggan i en mapp som heter images i samma mapp som alla andra dokument så därför är länkrna såhär-->
+          <img src="images/logga.jpg" alt="min logga" class="logo">
+        </a>
+
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html">Startsida</a></li>
+
+
+            <li><a href="kurser.html" class="active">Kurser</a></li>
+            <li>
+              <a href="bilder.html">Bilder</a>
+            </li>
+            <li>
+              <a href="kontakt.html">Kontakt</a>
+            </li>
+            <li>
+              <a href="about.html">Om</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <h1>Välkommen till Susanna Carlssons portfolio</h1>
+
+    </header>
+
+    <!--Skapar main där allt innehåll ska ligga-->
+    <main>
+
+      <h2>
+        Kurser jag läser år 1:
+      </h2>
+      <!--skapar två klasser för att kunna styla tabellen -->
+      <div class="table-wrap">
+        <table> <!--Table= nu startar jag en tabell-->
+          <!--Huvudet på tabellen-->
+          <thead>
+            <tr> <!--Table row, en rad-->
+              <th>Kurskod</th> <!--Table header, en rubrikruta-->
+              <th>Kursnamn</th>
+              <th>Progression</th>
+            </tr>
+          </thead>
+          <tbody> <!--Kroppen på tabellen-->
+            <tr class="even"> <!--En rad med kurs, skapar klass even för att kunna färga dessa rader-->
+              <td>DT057G</td> <!--En vanlig ruta i tabellen-->
+              <td>Webbutveckling 1</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>DT084G</td>
+              <td>Introduktion till programmering i Javascript</td>
+              <td>A</td>
+            </tr>
+            <tr class="even">
+              <td>DT200G</td>
+              <td>Grafisk teknik för webb</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>DT068G</td>
+              <td>Webbanvändbarhet</td>
+              <td>B</td>
+            </tr>
+            <tr class="even">
+              <td>DT003G</td>
+              <td>Databaser</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>DT211G</td>
+              <td>Frontend-baserad webbutveckling</td>
+              <td>B</td>
+            </tr>
+            <tr class="even">
+              <td>DT207G</td>
+              <td>Backendbaserat webbutveckling</td>
+              <td>B</td>
+            </tr>
+            <tr>
+              <td>DT208G</td>
+              <td>Programmering i TypeScript</td>
+              <td>B</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3"> <!--så den går över alla tre celler så jag kan centrera texten-->
+                Läsår 1
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!--Hela tabellen betyder= GÖr en rubrik, rita en tabell med tre kolumner: kurskod, kursnamn, progression. Lägg till rader med kurser i kroppen. Skriv läsår 1 som en fot längst ner under hela tabellen.-->
+      <h2>
+        Kurser jag läser år 2:
+      </h2>
+      <div class="table-wrap">
+        <table class="course-table">
+          <thead>
+            <tr>
+              <th>Kurskod</th>
+              <th>Kursnamn</th>
+              <th>Progression</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="even">
+              <td>IKO60G</td>
+              <td>Projektledning</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>DT071G</td>
+              <td>Programmering i #C.NET</td>
+              <td>A</td>
+            </tr>
+            <tr class="even">
+              <td>DT193G</td>
+              <td>Fullstack-utveckling med ramverk</td>
+              <td>B</td>
+            </tr>
+            <tr>
+              <td>DT209G</td>
+              <td>Webbutveckling för WordPress</td>
+              <td>B</td>
+            </tr>
+            <tr class="even">
+              <td>DT191G</td>
+              <td>Webbutveckling med.NET</td>
+              <td>B</td>
+            </tr>
+            <tr>
+              <td>DT210G</td>
+              <td>Fördjupad frontend-utveckling</td>
+              <td>B</td>
+            </tr>
+            <tr class="even">
+              <td>DT140G</td>
+              <td>Självständigt arbete</td>
+              <td>B</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">
+                Läsår 2
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </main>
+    <!--Skapar en footer-->
+    <footer>
+      <div class="footertext">
+        &copy; Webbutveckling 1 – DT057G •
+        <time datetime="2025-09-15">2025-09-15</time> •
+        Susanna Carlsson •
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

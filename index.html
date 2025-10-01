@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!--Skapar en class som döps till container för allt innehåll-->
+
+  <div class="container">
+    <!--Skapar en header som innehåller en nav + unorderdered list som ska bli min meny-->
+    <header>
+      <div class="topbar"> <!--Gör en class som heter topbar för att kunna göra en rad med logga och meny i CSS-->
+
+        <!--Lägger in loggan och gör så att den blir klickbar och tar en tillbaka till startsidan som är index.html-->
+        <a href="index.html">
+          <!--La loggan i en mapp som heter images i samma mapp som alla andra dokument så därför är länkarna såhär-->
+          <img src="images/logga.jpg" alt="min logga" class="logo">
+        </a>
+        <!--Navigering huvudmeny-->
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html" class="active">Startsida</a></li>
+
+            <li>
+              <a href="kurser.html">Kurser</a>
+            </li>
+            <li>
+              <a href="bilder.html">Bilder</a>
+            </li>
+            <li>
+              <a href="kontakt.html">Kontakt</a>
+            </li>
+            <li>
+              <a href="about.html">Om</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <h1>Välkommen till Susanna Carlssons portfolio</h1>
+
+    </header>
+
+    <!--Skapar main där allt innehåll ska ligga-->
+    <main>
+      <!--Skapar tre sections med klasser där innehållet för sidan ska vara fördelat-->
+      <section class="left">
+        <h2>Lorem ipsum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima fugit aperiam, fugiat veniam quaerat dolores?
+          Quisquam rerum eligendi omnis sapiente ut explicabo, molestiae, natus dolorum similique, expedita et ab esse!
+        </p>
+        <p>Totam culpa cum qui voluptatibus quidem debitis suscipit praesentium saepe laborum aliquam eligendi repellat
+          illo, magni voluptas sapiente obcaecati! Dolore nisi libero quam obcaecati est, corporis fuga pariatur
+          reprehenderit? Deleniti!</p>
+        <p>Facere quibusdam officia cum! Labore reiciendis placeat est sunt cum doloremque nesciunt? Earum similique
+          dolorem reprehenderit sint labore voluptatum non, voluptatibus maiores harum debitis eius eveniet ad inventore
+          nobis velit.</p>
+
+      </section>
+      <section class="middle">
+        <h2>Mina projekt:</h2>
+        <article class="post">
+          <!--Gör en class för alla tre inlägg för att kunna ändra i css -->
+
+          <!--a = gör något klickbart, href berättar vart knappen ska leda. target blank säger "öppna i nytt fönster när man klickar. Sedan länkar du bilden, alt visas om inte bilden laddas"-->
+          <a href="images/nicomat.jpg" target="_blank"> <img src="images/nicomat.jpg" alt="Nico äter mat"></a>
+          <p>2024-12-28</p>
+          <h3>Hemsida om Nico i HTML</h3>
+          <p>
+            I grundkursen Webbutveckling skulle vi göra en grundläggande hemsida i html. Jag valde att lägga pyttelite
+            CSS, då jag tolkade instruktionerna som att man skulle efterlikna lärarnas exempelbilder. Detta blev en
+            minifaktasida om min son Nico.
+          </p>
+          <p>
+            <a href="https://html2punkt2.netlify.app/" target="_blank" rel="noopener">
+              Besök projektet på Netlify
+            </a>
+          </p>
+        </article>
+
+        <article class="post">
+          <h3>Projekt Pizzabot</h3>
+          <a href="images/pizza.jpg" target="_blank"> <img src="images/pizza.jpg" alt="Pizza"></a>
+
+          <p>2025-09-15</p>
+          <p>För att lära mig grunderna i javascript var en av övningarna jag gjorde att skapa en pizzabot.</p>
+          <p><a href="https://sannaspizzeria.netlify.app/" target="_blank" rel="noopener">
+              Besök projektet på Netlify
+            </a></p>
+        </article>
+
+        <article class="post">
+          <h3>Projekt Djurkul</h3>
+          <a href="images/giraff.jpg" target="_blank"> <img src="images/giraff.jpg" alt="Giraff"></a>
+          <p>2025-03-17</p>
+          <p>För att träna grunderna i CSS och HTML samt resposivitet gjorde jag en sida om djur. Detta var även ett
+            antagningsprov till en yrkeshögskola jag tackade nej till för att studera på Mittuniversitetet.</p>
+          <p><a href="https://djurkul.netlify.app/" target="_blank" rel="noopener">
+              Besök projektet på Netlify
+            </a></p>
+        </article>
+
+
+      </section>
+      <section class="right">
+        <h2>Lorem ipsum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia deserunt reprehenderit odio voluptatibus,
+          architecto autem? Maxime ab consectetur similique blanditiis adipisci error nihil quidem, tenetur temporibus
+          provident porro aspernatur voluptatem?</p>
+        <p>Numquam iste recusandae explicabo provident alias esse voluptatibus sit nihil aspernatur, sapiente a maiores,
+          assumenda tempora delectus exercitationem soluta placeat excepturi eveniet neque error amet obcaecati! Dicta
+          accusamus officiis minima?</p>
+        <p>Commodi earum consequatur nobis provident aspernatur ullam cum maxime doloremque iusto possimus eius illum
+          quod sint omnis itaque, perferendis consequuntur dolorem quaerat assumenda, quibusdam ut adipisci neque esse.
+          Quis, officia.</p>
+      </section>
+    </main>
+    <!--Skapar en footer-->
+    <footer>
+      <div class="footertext">
+        &copy; Webbutveckling 1 – DT057G •
+        <time datetime="2025-09-15">2025-09-15</time> •
+        Susanna Carlsson •
+        <a href="mailto:suca2500@student.miun.se">suca2500@student.miun.se</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
